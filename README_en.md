@@ -12,7 +12,7 @@
   <a href="https://tchap.numerique.gouv.fr">
     Presentation website
   </a> - 
-  <a href="contact@tchap.beta.gouv.fr">
+  <a href="mailto:contact@tchap.beta.gouv.fr">
     Reach out
   </a>
 </p>
@@ -22,8 +22,8 @@
 
 Tchap is part of la suite numérique, a set of tools and apps for the french public sector.
 You can find more infos :
-- 📖 [on the website](https://suite.numerique.gouv.fr)
-- 📦 [on the github organization](https://github.com/suite-numerique)
+- 📖 [on the website](https://lasuite.numerique.gouv.fr/)
+- 📦 [on the github organization](https://github.com/suitenumerique)
 
 ## Getting started 🔧
 
