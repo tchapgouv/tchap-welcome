@@ -12,7 +12,7 @@
   <a href="https://tchap.numerique.gouv.fr">
     Presentation website
   </a> - 
-  <a href="contact@tchap.beta.gouv.fr">
+  <a href="mailto:contact@tchap.beta.gouv.fr">
     Reach out
   </a>
 </p>
