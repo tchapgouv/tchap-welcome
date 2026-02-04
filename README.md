@@ -22,8 +22,8 @@
 
 Tchap fait partie de la suite numérique, un ensemble de outils et applications pour le secteur public français.
 Vous pouvez trouver plus d'informations :
-- 📖 [sur le site web](https://suite.numerique.gouv.fr)
-- 📦 [sur l'organisation github](https://github.com/suite-numerique)
+- 📖 [sur le site web](https://lasuite.numerique.gouv.fr/)
+- 📦 [sur l'organisation github](https://github.com/suitenumerique)
 
 ## Getting started 🔧
 
